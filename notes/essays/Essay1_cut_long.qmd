@@ -1,0 +1,110 @@
+---
+title: "Video Essay 1"
+date: "11-25-2026"
+author: "William Fowle"
+
+format:
+    pdf:
+        toc: false
+        number-sections: false
+        margin-top: 1in
+        margin-left:  1in
+        margin-right: 1in
+        margin-bottom: 1in
+        mainfont: Times New Roman
+        fontsize: 12pt
+        linestretch: 1.67
+
+
+---
+
+{{< pagebreak >}}
+
+This first essay is on John Mearsheimer's video lecture "Why China Cannot Rise Peacefully," the title it has on YouTube (Centre for International Policy Studies uOttawa, 2012). John Mearsheimer is a realist in his perspective.[^1][^2] At the beginning of his lecture, he states five key assumptions. First, no authority sits above states; there is anarchy among states. Second, all states have some offensive military capability. Third, no state can be certain about the intentions of another state. Fourth, the principal goal of every state (not the only goal, but the principal goal) is survival. Fifth, each state is a rational actor. He later states that he views each state as a black box, somewhat like an individual: domestic politics aside, it is a rational actor regardless of what is going on behind the scenes.
+
+[^1]: Mearsheimer himself appears to identify himself, or at least his theory, as realist in nature (Centre for International Policy Studies uOttawa, 2012, 1:21:41).
+[^2]: Can also refer to the realist definition according to course materials (Bak, 2026b).
+
+
+Mearsheimer states the result of these assumptions is that states fear each other. He also states that, given the anarchy among states, the best survival mechanism for a state is to be powerful, and specifically, the best position is to be a regional hegemon. In Mearsheimer's mind, a global hegemon is not possible (Centre for International Policy Studies uOttawa, 2012, 18:56). Mearsheimer points to the US as a chief example of a regional hegemon. He argues that the reason the U.S. has such a large global presence is that it is such a great regional hegemon in the Western Hemisphere. Its regional hegemony allows the US to be "free to roam." Because it is free to roam, it can project power in other places in the world, such as Europe or Asia. Other countries cannot do that because they do not have the regional hegemony the U.S. does; therefore, their resources must be focused on regional defense and not on power projection.
+
+It is out of these premises that Mearsheimer argues that China cannot rise peacefully. At the end of the day, U.S. foreign policy is about preventing other states from having an impact on the U.S. The U.S. therefore uses its ability to roam to prevent other states from becoming regional hegemons that would also be able to roam and project power across the globe. He cites U.S. foreign policy since the 1700s: the U.S. dominating the continental U.S., then the Monroe Doctrine and the Spanish-American War, where the U.S. really starts to establish its regional hegemony, and then U.S. foreign policy since World War I and World War II. Since the world wars, the main focus of U.S. power projection has been Europe. With the fall of the Soviet Union, though, that power projection has changed, and the U.S. is starting to shift more of its effort towards Asia.
+
+From there, Mearsheimer lays out the stakes from the Chinese perspective. He briefly encourages the listener to think back on recent Chinese history, though he doesn't name any particular event. Given the Opium Wars with the British or the Sino-Japanese War, it is common knowledge that China has an incentive, from a survival perspective, not to want to be weak. He ties this back to his theory: since every state's core goal is survival, China has every incentive to leverage its position to become a regional hegemon and prevent the abuses that occurred in the past from occurring in the future. In effect, the Chinese will want their own version of the Monroe Doctrine. From there, according to Mearsheimer, you need only ask, "How might the US respond to the Chinese attempting to dominate Europe?" <!-- CHECK B: is "Europe" what he says here? His usual comparison is China moving into the Western Hemisphere. -->
+
+According to Mearsheimer, the US does not tolerate peer competitors. In addition, Chinese neighbors like India or Japan have an inverse incentive, because of their own fear of China, to want to compete with China. He believes the balancing coalition will be South Korea, Japan, Taiwan, Singapore, Vietnam, India, and Russia, along with the US (Centre for International Policy Studies uOttawa, 2012, 32:05). These coalitions will face an intense security competition over the coming years. This points to a "security dilemma": effectively, the steps that states take in defense appear offensive in nature to the other side (Bak, 2026b). The formation of a US coalition on China's doorstep will almost certainly be viewed as an offensive action in Beijing, Mearsheimer argues. Even if the US goal is containment, the security dilemma means the Chinese will view it as offensive in nature, and this can be said about both sides, Mearsheimer concludes.
+
+Overall, looking at his lecture, which according to YouTube is 14 years old, his perspective has held up quite well in some areas. He doesn't claim to be an oracle; in fact, he states that he will likely only be right about 75% of the time, as is typical of the social sciences (Centre for International Policy Studies uOttawa, 2012, 37:25). U.S. foreign policy has continued to shift away from Europe. You can see resources shifting between what Mearsheimer deems the three strategic areas of the world that matter to the U.S.: Europe, the Persian Gulf, and Northeast Asia.
+
+One of the reasons he cites for China not being able to establish regional hegemony is not just U.S. power projection but also China's neighbors in the region, like Japan, India, and Russia, which theoretically fear its rise. If China rises to the power of a regional hegemon, that suppresses their ability to have a say in their own region and potentially affects their own ability to survive as a state. Those states then have an incentive to partner with the United States, which can help combat Chinese regional influence and assist in containing the Chinese from becoming overly dominant in their region.
+
+This idea that Mearsheimer argued in his lecture does not hold up entirely. In his lecture, he cited countries like India and Russia becoming regional allies of the US, or the "balancing coalition" that would help combat China's rise. However, Russia appears to have sided with China, as has India. It appears that at least some nations have made a decision between one regional hegemon and another based not only on survival but on their ability to thrive under either. Russia does not view US influence in the region as a positive aspect by which it can continue to grow in its own power; therefore, it has sided with China, along with other nations, in both economic and military senses. <!-- CHECK C: needs a source. India siding with China, especially militarily, is easy to challenge (India is in the Quad with the U.S.). -->
+
+Now, the US has other interests in the region than just protecting the Western Hemisphere militarily. The global semiconductor trade runs through the very region China wants to dominate, and specifically, it runs through a territory that China's official policy states is Chinese: Taiwan. It is a dilemma for both powers, neither of which has made a move yet, but it is a signal to the world. If China were ever to make a move on Taiwan, it would be broadcasting not just to the region but to the world that it believes it is more capable as a regional hegemon than the U.S. is at projecting power and protecting its allies: "We believe we can take Taiwan and make it truly ours." This would not only give China control of its region, but it could influence any economy globally by controlling the semiconductor supply.
+
+The strategic implications for US regional hegemony are quite stark. Western economies are more reliant on information economies. In order to continue to have a healthy information economy, it's important to have cheap and readily available semiconductors available to all sectors. If China were to control the global supply (or most of the global supply) of semiconductors, it could greatly influence any region on the globe. The US is actively attempting to mitigate this risk by inviting TSMC onto US shores (National Institute of Standards and Technology [NIST], n.d.; TSMC, 2025). The US therefore holds an advantage, since TSMC's knowledge sharing and offshoring allow the US to grow its own domestic production of semiconductors in the event China took action with regard to Taiwan. Still, the clock is ticking. Semiconductor manufacturing is amongst the most complex processes on earth, with some of the most delicate supply chains. China is attempting to grow its own domestic production, mainly via IP theft. <!-- CHECK D: "mainly via IP theft" needs a source, or soften to "partly". --> The US has combatted this by implementing the CHIPS Act and export controls.
+
+This brings up a further point regarding China: in his lecture, Mearsheimer assumes that Chinese growth will continue unabated at its current rate. However, in the 14 years since, China's housing market has crashed, its population is slated for one of the largest demographic collapses in history (Bouey et al., 2026), and many countries are no longer willing to share sensitive IP with Chinese industry. The techniques that China previously used to attain such massive GDP growth are starting to slow. It is likely that China is nearing the peak of its power, either this decade or the next. According to our lecture notes, this could mean that China initiates a conflict as a preventive war, as described in the Bargaining Models of War lecture notes (Bak, 2026a).
+
+However, let's analyze what China might do to conduct a preventive war, such as an invasion of Taiwan. First of all, in the modern era of war fighting, it's important to acknowledge that a smaller state with modern equipment can be quite difficult to conquer, as seen in the Russo-Ukrainian War. In this war, Ukraine has successfully fought a much larger Russian force to effectively a stalemate over a massive land-based front line. Therefore, while Chinese combat potential may be quite large compared to Taiwan's, this does not mean that China's size alone would win it this fight.
+
+During World War II, the Japanese occupied the territory of Taiwan, then called Formosa. In March 1944, as the US advanced across the Pacific, U.S. planners came up with Operation Causeway, the US plan to invade Japanese-occupied Taiwan. The US wanted to use Taiwan to establish air bases to bomb Japan and to support further advances into China (Easton, 2024a, p. 11). U.S. intelligence estimated that some 20,000 to 35,000 Japanese defenders were on the island (Easton, 2024a, p. 22). By August of 1944, planners estimated that some 776,913 personnel would be required to capture and then occupy Taiwan and Xiamen Bay (Easton, 2024a, p. 21). These numbers were so large that the War Department found that even if the war in Europe had ended by November 1, 1944, the plan to invade Taiwan would still be some 40,000 troops short (Easton, 2024a, p. 20).
+
+U.S. planners also found that on the beaches on Taiwan that could support amphibious operations, the underwater gradients were so slight that large ships could not approach within 1.5 to 2 miles of shore. Small boats and landing craft likewise would likely run aground a hundred to several hundred yards from the shoreline, forcing unprotected infantry to wade slowly across a long swath of open water before reaching dry sand (Easton, 2024a, p. 14). Meanwhile, many of the invasion beaches had towns and were backed by cliffs that would give Japanese defenders good sightlines to fire on advancing troops (Easton, 2024a, p. 14).
+
+Additionally, U.S. planners found that the beaches alone could not carry the tonnage necessary to support major combat operations (Easton, 2024a, p. 15). Therefore, US forces would have to land on the beaches and then advance inland and take the port of Takao (Kaohsiung) before they could offload major support elements (Easton, 2024a, p. 15). Ultimately, US planners found that much less costly plans existed and therefore scrapped Operation Causeway (Easton, 2024a, p. 28). Effectively, a US force that was seasoned and well equipped for a variety of amphibious operations deemed an invasion of Taiwan, which had some 20,000 to 35,000 Japanese defenders, too costly because of the above-mentioned challenges, challenges the Chinese PLA would have to face today.
+
+Today, the PLA lacks the amphibious lift to carry even the roughly 30,000 personnel of its six amphibious combined-arms brigades (Blasko, 2024, p. 75). Any major invasion would have to rely heavily on civilian ships (Erickson et al., 2024, p. 11), and the vast majority of those ships would need access to Taiwan's ports to unload (Easton, 2024b, p. 342). Like the U.S. plan, a Chinese invasion would first have to seize those ports with amphibious forces it does not have the lift to carry. If the US predicted that some 750,000-plus troops were required to combat a garrison of 35,000, what figure must China require against a Taiwanese military with 169,000 active personnel and 1.66 million reservists (DefenseMatrixLab, 2026)? If we judge by a simple ratio of 777,000 offensive troops for every 35,000 defenders, then we find that China may require as many as 3.75 million troops just to combat Taiwan's 169,000 active personnel. That figure balloons to 40.5 million if you also account for Taiwan's reservists.
+
+These numbers pose a significant challenge to China, as it is facing a major demographic crisis. According to RAND, China is projected to lose about 250 million of its current 1.4 billion people by 2050. By then, people 65 and older could make up nearly one-third of the population, with fewer than two working-age adults for every person 65 and older. China's younger age groups are much smaller than its older groups (Bouey et al., 2026). So not only does China have a shrinking population, but it also cannot land a large force on Taiwan until it seizes the island's ports, and it lacks the dedicated amphibious lift to seize them. Population and logistics aside, China has very little contingency for its oil supply. Imports cover about two-thirds of its consumption (Worldometer, n.d.), over 90% of those imports arrive by sea, and its stockpiles amount to roughly 104 days of net imports (Downs, 2026). The only route the US could not contest, the pipeline from Russia, carries less than a tenth of those imports (Downs, 2026; U.S. Energy Information Administration [EIA], 2026). With its operations in Venezuela (Parraga, 2026) and Iran (Institute for the Study of War & Critical Threats Project, 2026), the US has already leveraged its control over some 15% of China's oil imports (Downs, 2026), and given its intervention in Venezuela, it could plausibly pressure other suppliers, such as Brazil, as well. If the Chinese cannot attain a large enough supply of oil, then any long-winded operation to take Taiwan is effectively moot, as oil is essential to maintaining large-scale military operations.
+
+
+In terms of policy recommendations, the U.S. remains in a strong position to prevent China from establishing a regional hegemony. China has every reason to accept its position, as any invasion of Taiwan would be extremely costly, and any victory would be Pyrrhic in nature, as China would likely no longer have enough force to enforce its regional hegemony. Likewise, by contesting China's oil supply, the US can effectively ensure that China cannot sustain a long war over Taiwan.
+
+The US, for its part, needs to continue its waiting game, not allow Chinese IP theft to continue, and likewise empower its regional allies enough to make it credible that the US would support its allies in Asia in the event of Chinese military action.
+
+{{< pagebreak >}}
+
+# References {.unnumbered}
+
+```{=latex}
+\begingroup
+\setlength{\parindent}{-0.5in}
+\setlength{\leftskip}{0.5in}
+```
+
+Bak, D. (2026a). *Bargaining models of war* [Lecture notes]. POLS 2361: International Politics, Texas Tech University.
+
+Bak, D. (2026b). *State, power, anarchy, and international relations paradigms* [Lecture notes]. POLS 2361: International Politics, Texas Tech University.
+
+Blasko, D. J. (2024). The PLAGF amphibious force: Missions, organization, capabilities, and training. In A. S. Erickson, C. M. Kennedy, & R. D. Martinson (Eds.), *Chinese amphibious warfare: Prospects for a cross-strait invasion* (CMSI Study No. 8, pp. 65–84). China Maritime Studies Institute, U.S. Naval War College. https://digital-commons.usnwc.edu/cmsi-studies/8
+
+Bouey, J., Pollard, M. S., Wang, A. X., & Pandey, R. (2026). *China's aging population and the implications for China's security* (Research Brief No. RB-A3372-1). RAND Corporation. https://www.rand.org/pubs/research_briefs/RBA3372-1.html
+
+Centre for International Policy Studies uOttawa. (2012, October 26). *Why China cannot rise peacefully* [Video]. YouTube. https://www.youtube.com/watch?v=CXov7MkgPB4
+
+DefenseMatrixLab. (2026, November 11). *Taiwan military strength 2026*. https://www.defensematrixlab.com/en/countries/taiwan
+
+Downs, E. (2026, January 29). *Where China gets its oil: Crude imports in 2025 reveal stockpiling and changing fortunes of certain suppliers, including those sanctioned*. Center on Global Energy Policy, Columbia University. https://www.energypolicy.columbia.edu/where-china-gets-its-oil-crude-imports-in-2025-reveal-stockpiling-and-changing-fortunes-of-certain-suppliers-including-those-sanctioned/
+
+Easton, I. (2024a). *Invasion plans: Operation Causeway and Taiwan's defense in World War II* (China Maritime Report No. 42). China Maritime Studies Institute, U.S. Naval War College. https://digital-commons.usnwc.edu/cmsi-maritime-reports/42
+
+Easton, I. (2024b). Hostile harbors: Taiwan's ports and PLA invasion plans. In A. S. Erickson, C. M. Kennedy, & R. D. Martinson (Eds.), *Chinese amphibious warfare: Prospects for a cross-strait invasion* (CMSI Study No. 8, pp. 341–370). China Maritime Studies Institute, U.S. Naval War College. https://digital-commons.usnwc.edu/cmsi-studies/8
+
+Erickson, A. S., Kennedy, C. M., & Martinson, R. D. (Eds.). (2024). *Chinese amphibious warfare: Prospects for a cross-strait invasion* (CMSI Study No. 8). China Maritime Studies Institute, U.S. Naval War College. https://digital-commons.usnwc.edu/cmsi-studies/8
+
+Institute for the Study of War & Critical Threats Project. (2026, November 23). *Iran update, November 23, 2026*. https://understandingwar.org/research/middle-east/iran-update-november-23-2026/
+
+National Institute of Standards and Technology. (n.d.). *TSMC Arizona*. CHIPS for America. https://www.nist.gov/chips/tsmc-arizona-phoenix
+
+Parraga, M. (2026, March 3). Venezuela's oil exports fell in February with loss of China, larger cargoes ahead. *Reuters*. https://www.reuters.com/business/energy/venezuelas-oil-exports-fell-65-february-with-loss-chinese-market-data-shows-2026-03-03/
+
+TSMC. (2025, March 4). *TSMC intends to expand its investment in the United States to US\$165 billion to power the future of AI* [Press release]. https://pr.tsmc.com/english/news/3210
+
+U.S. Energy Information Administration. (2026, July 31). *China's crude oil imports fell in the second quarter*. https://www.eia.gov/todayinenergy/detail.php?id=67905
+
+Worldometer. (n.d.). *China oil reserves, production and consumption statistics*. https://www.worldometers.info/oil/china-oil/
+
+```{=latex}
+\endgroup
+```

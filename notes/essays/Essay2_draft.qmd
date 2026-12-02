@@ -1,0 +1,116 @@
+---
+title: "Video Essay 2"
+date: "11-25-2026"
+author: "William Fowle"
+
+format:
+    pdf: 
+        toc: false
+        number-sections: false
+        margin-top: 1in 
+        margin-left:  1in
+        margin-right: 1in
+        margin-bottom: 1in
+        mainfont: Times New Roman
+        fontsize: 12pt
+        linestretch: 1.67
+        
+---
+
+# Summary of Lecture
+
+In his lecture *Why Is Ukraine the West's Fault?*, John Mearsheimer argues that the conflict in Ukraine is the West's fault. In his slide on the causes of the conflict, he states that the West's goal ("the West" meaning Europe and the United States) was to remove Ukraine from Russian influence and incorporate it into the West. His direct quote is that "the West wants to make Ukraine a Western bulwark on the Russian border" (The University of Chicago, 2015, 10:32). On his account, that goal was pursued through three elements: NATO expansionism, EU expansionism, and the fostering of the Maidan revolution, which he also calls the Orange Revolution.
+
+He also argues that Putin views the promotion of democracy as a direct threat to his regime, a premise that shapes how he reads Russian behavior.
+
+Mearsheimer grounds much of his case in the post-Cold War expansion of NATO and the EU, which steadily drew in countries such as Poland, Romania, and the Baltics: they adopted Western policies, some were admitted into the European Union, and some also joined NATO. He turns to the 2008 Bucharest summit (The University of Chicago, 2015, 15:38), where, he says, NATO expressed its interest in eventual membership for Ukraine and Georgia. He argues that Russia's subsequent war with Georgia followed from that, and that the outcome left the Georgian state no better off.
+
+He develops the causes of the conflict further in his account of the Maidan sequence (The University of Chicago, 2015, 17:38). Yanukovych was negotiating a deal with the EU, and Russia insisted that Ukraine involve Russia in any deal with the EU; otherwise it would not be permitted to sign. The EU, for its part, was unwilling to give Ukraine a very good deal because of the corruption in its government; it wanted Ukraine to remove that corruption before it could be accepted. Russia then offered a "sweetheart" $15 billion deal in exchange, and Yanukovych ultimately said no to the EU. That decision spurred the protests in Kiev that led to his ouster and, in Mearsheimer's telling, to the conflict in Ukraine.
+
+After the coup on February 22, Ukraine's parliament repealed the minority laws protecting Russian-language speakers. Around the same time (February 27 through 28), the Russians began seizing Crimea, and they also began fighting in eastern Ukraine in support of LPR and DPR forces there. That is the timeline he lays out.
+
+He defends Russia's actions mainly through the Monroe Doctrine analogy: how would we feel, as a great power, if Russian troops were stationed near our borders? We would not be comfortable (the Cuban Missile Crisis being the obvious illustration). On his account, Russia is acting in defense of its interests, and Putin in defense of his regime. This, he says, is why Russia took Crimea: if Ukraine were to join NATO, Russia did not want to lose its naval base there.
+
+He also argues that Russia is not trying to conquer Ukraine or re-establish the USSR. Rather, Russia wants to wreck Ukraine, economically and militarily, so that it cannot be an effective strategic actor. He further claims that Ukraine is a losing hand for the West and is not of vital strategic importance to it, pointing to John McCain and the United States' unwillingness to fight over Ukraine.
+
+His preferred outcome is for Ukraine to become a neutral buffer state between NATO and Russia, which the West could help build up economically. He also claims that NATO expansionism is dead, and he warns that pushing Russia is dangerous because Putin has nuclear weapons: is it worth risking nuclear war over a piece of land that is not of vital interest?
+
+He cites a survey of Ukrainian opinion by region (The University of Chicago, 2015, 7:43). Asked whether Ukraine should join the EU or the Russian-sponsored trade union, the western states showed major support for the EU while the eastern states showed no major opposition to it; the east was roughly evenly split, and no region showed a majority in favor of the Russian union. On NATO membership, the survey shows a clearer split: some eastern portions of Ukraine were less pro-NATO, though even there no majority opposed joining.
+
+Finally, he claims that there was no evidence the West regarded Putin as aggressive before its expansionist efforts in Ukraine. In his account, the West decided Russia was aggressive only after the conflict began.
+
+# Evaluation and Perspective
+
+Mearsheimer's claims vary in their degree of correctness, and I want to evaluate a few of them on their merits. Two stand out: that Ukraine did not want to join the European Union, and that the Maidan revolution was not a genuine popular uprising but was driven by far-right extremists.
+
+On the idea that Ukraine was split East-West on whether it should join the EU: this is false. First, his own data contradicts him. He presents the International Republican Institute's 2015 municipal survey to show that Ukraine as a country could not agree on EU or NATO membership, but on the EU the data shows that a clear preference did exist: the EU out-polled the Russian-led Customs Union in every southeastern city surveyed, the Customs Union never reached a majority anywhere, and nationally 57 percent chose the EU against 13 percent for the Customs Union (International Republican Institute [IRI], 2015, p. 17). The survey supports that Ukraine as a nation, not just its western portions, wanted to join the EU, and on NATO membership the southeast was genuinely split: opposition led in most cities, but only Odesa gave it an outright majority (IRI, 2015). The genuine east–west split in the data is over NATO, not economic integration. Seen this way, Russia's interference in Yanukovych's negotiations with the EU was itself clear meddling in Ukrainian affairs, which means it would not have required any support from Western governments to produce a popular uprising, or what Mearsheimer calls an "Orange Revolution."
+
+Mearsheimer interjects in his description of the Maidan protests that Ukrainian 'fascists' were present (The University of Chicago, 2015, 20:30). While he does not claim the protests were driven by fascists, his inclusion of that data point with regard to the protests offers us some insight into what data points he is reading to include that in his description. This claim follows a well-known Putin narrative regarding the protests: that there were armed fascist protesters, that "nationalists, neo-Nazis, Russophobes and anti-Semites executed this coup," a line that, as Kirchick noted at the time, "various American pundits, on both the left and right, have essentially repeated … to discourage American support for Ukraine's new government" (Kirchick, 2014). Likhachev likewise treats the "fascist" label as "an important way of discrediting" the Maidan's participants (Likhachev, 2016, p. 5). In reality, the far right was electorally marginal for most of Ukraine's independence, and its influence collapsed after Yanukovych's ouster: Svoboda fell from 10.44 percent in 2012 to 4.71 percent in 2014, losing its parliamentary faction, and Right Sector, which its own leader put at roughly 1,500 members among hundreds of thousands of protesters, has never been nationally competitive (Kirchick, 2014; Likhachev, 2016, pp. 7–8, 15–16). If fascists had led the revolution, their parties would at least be competitive in national elections; they were not. At best, an honest description would be that these parties participated in the protests, not that they had any leading say.
+
+What is more damning for Mearsheimer is where the far right actually mattered, as a military component of the Russian side. Likhachev documents that the FSB pressed activists such as Alexander Valov to organize Russian National Unity branches and send fighters to the Donbas, and that professional soldiers and operatives of the special unit "Grom" were embedded in far-right formations; he concludes that Russian radicals were used "from the very beginning to spark off the conflict, mimicking revolts by Ukrainian citizens themselves," and that the Donbas rebellion would hardly have unfolded as it did without them (Likhachev, 2016, pp. 20–22). Therefore, it could be more clearly argued that without direct Russian intervention, it is unlikely that Ukrainian revolts in the East would have amounted to the military conflict that lasted in that state from 2014–2022.
+
+None of this is to defend democracy promotion as a cover for intervention; Mearsheimer is right that American policy has often played that role, especially during the Cold War. The difference is that in Ukraine the expansion of democracy had majority popular support, which is precisely why it did not require Western engineering. Therefore, the result of the Maidan revolution was not simply evidence of Western 'expansionism' but instead a popular force within the nation itself exercising its right to operate as a sovereign nation. Russia's resulting actions are therefore not meant to combat simply Western expansionism, but instead to deter the shrinking of Russian influence within its own region.
+
+Where he is right, it cuts against him. He also cites that a clear majority of Ukrainians, in both the east and the west, want to maintain the Ukrainian state, and that both Russian- and Ukrainian-speaking people want Ukraine to remain Ukrainian rather than be joined to or annexed by Russia, which undercuts his own portrait of a country split beyond repair. It is therefore the Ukrainian people's right as a sovereign state to decide these matters.
+
+Another claim he makes is that the West did not view Putin as aggressive prior to his intervention in Ukraine. He states that "there is no evidence we thought Putin was aggressive before the [Ukrainian] crisis" (The University of Chicago, 2015, 30:56).
+
+That is false on the record. As early as 2002, American analysts were warning that U.S. forces were "being prepared for extended confrontation, not political accommodation," and that American nuclear targeting remained directed primarily at Russia and China (Steinbruner & Lewis, 2002). By 2007, Putin himself was denouncing the "unipolar" order in Munich while citing Russia's strict compliance with the Conventional Armed Forces in Europe (CFE) Treaty as proof it was no threat (Putin, 2007), yet Moscow was simultaneously pressing to strip the treaty's flank limits, and on July 14, 2007, it announced that it would suspend compliance (Blank, 2009; Center for Arms Control and Non-Proliferation, 2022). The pattern repeated in Georgia in August 2008, which European analysts read as the "exponent of Russia's assertive security policy" (de Haas, 2009). The claim that there was no evidence of Russian aggression before Ukraine does not survive the historical record at all.
+
+His argument about Ukraine's strategic value is a straw man: he reasons that if the United States is not willing to fight over Ukraine, then Ukraine is clearly not of strategic importance to it, but that does not clearly follow. A simple comparison is England during World War II: the United States at the outbreak of the war in Europe did not initially join, but did that mean that Europe was not of vital strategic importance? The same logic can be applied here. This is not to say that the United States should or does view Ukraine (especially at that time) with vital strategic importance, but only that his claim (that because the US is not willing to fight, it is not important) does not hold. Later in the 21st century it became increasingly important.
+
+Mearsheimer likewise claims that NATO expansionism is dead because of Russian actions, but in fact, because of Russian actions such as Russia's full-scale invasion of Ukraine in 2022, countries like Sweden and Finland expressly joined NATO (Brooke-Holland, 2024). That expansion is quite the opposite of his prediction. Additionally, while he claims that Russia's intent of wrecking Ukraine, thereby rendering it useless to NATO, may truly be Russia's intention, the actual outcome of that action for Russia may point us to its declining power as a state. Ukraine, since the full-scale invasion of 2022, has steadily degraded Russian capabilities and has inflicted severe damage on Russian industry while also sustaining quite intense damage itself.
+
+# Policy Recommendations
+
+John Mearsheimer is a legendary political scientist; however, his take on Ukraine from 2015 does not hold up well. He predicts that it would be within the US interest to empower Russia as an ally against China rather than subvert it by supporting Ukraine. However, since 2014 the US has openly supported Ukraine, including providing material support to its war effort after the Russian 2022 invasion of Ukraine. Russia has, due to sanctions placed on its oil industry, partnered closely with China to sell its oil. Likewise, the Chinese appear to offer Russia indirect military support as of 2026, mainly through the provision of dual-use import goods (U.S.-China Economic and Security Review Commission [USCC], 2026).
+
+Russia's war in Ukraine may in fact be an effort to combat NATO influence in the region, but more likely it is what our course would describe as a 'preventive war' (Bak, 2026a). Russia, and more literally Putin's regime, realizes that Russia, as a major power in the Eurasian region, is declining. He likely recognizes that, as his power declines, his ability to exert influence on his neighbors as they democratize (even and especially naturally) presents a significant threat to his regime. It is within his interest to ensure that Russian politics is the dominating political culture of his surrounding neighbors, to prevent democratic influence from overcoming the current Russian political system. If such an influence were to create a similar 'Maidan' protest in Russia as it did in Ukraine, it would be a direct threat to Putin's livelihood.
+
+It could be argued, therefore, on the merits, that not because of NATO but because of Russia's status as a declining power, its war in Ukraine is a war of survival. Mearsheimer is right that Russia's failure in that war could be a direct threat to NATO, as Russia's ample stock of nuclear weaponry could be used if Putin were to become desperate enough. However, the reality may be quite the opposite: if Putin were ever to get to the point where the use of nuclear weapons was necessary for his survival, it is likely far too late for his regime.
+
+So how does the US respond in this scenario? First of all, Mearsheimer is correct in assuming that the US would pivot towards China and see Europe as less strategically important. In fact, the US has shifted most of its strategic focus towards China in a uniquely bipartisan effort. It has stated that Europe must be prepared to defend itself, and in turn most European governments, saddled with pension debt, have moved what little they can towards their defense industry. I don't believe US policy should change towards Ukraine. I believe that Ukraine must (and largely has) find a way to protect its own sovereignty. If it is successful in fending off the Russian Bear, then it has likely earned the right to join NATO and deter further Russian aggression. However, what Ukraine must do to defeat Russia is unclear.
+
+The US has a vested interest in seeing peace between Ukraine and Russia for the very simple reason that Putin's regime is mostly stable domestically. That's a predictable backdrop for Russia's possession of a massive nuclear arsenal; it is in everyone's (not just the US's) interest for Putin to survive in Russia. Therefore, the US will likely try to find the nearest off-ramp to the conflict it can without further provoking Russia.
+
+Likewise and inversely, it's within the US's best interest to not promote the seizure of sovereign democratic states by autocratic regimes. If Ukraine were to fall, the message that sends to Beijing is clear: as long as I can pose enough of a material threat, then the US will not intervene in Taiwan, which means that even if costly, it's Beijing's for the taking. Such a theme would be directly detrimental to US strategic interests in Asia. Therefore, not only does the US need the war to end without a clear winner, but Russia must not be seen as successful in any way, so as not to convince China that such an action is even worth considering.
+
+{{< pagebreak >}}
+
+# References {.unnumbered}
+
+```{=latex}
+\begingroup
+\setlength{\parindent}{-0.5in}
+\setlength{\leftskip}{0.5in}
+```
+
+Bak, D. (2026a). *Bargaining models of war* [Lecture notes]. POLS 2361: International Politics, Texas Tech University.
+
+Bak, D. (2026b). *State, power, anarchy, and international relations paradigms* [Lecture notes]. POLS 2361: International Politics, Texas Tech University.
+
+Blank, S. J. (2009). *Russia and arms control: Are there opportunities for the Obama administration?* Strategic Studies Institute, U.S. Army War College. https://media.defense.gov/2023/May/04/2003215775/-1/-1/0/1999.PDF
+
+Brooke-Holland, L. (2024, March 11). *NATO enlargement: Sweden and Finland* (Research briefing No. CBP-9574). House of Commons Library. https://commonslibrary.parliament.uk/research-briefings/cbp-9574/
+
+Center for Arms Control and Non-Proliferation. (2022). *Treaty on Conventional Armed Forces in Europe* [Fact sheet]. https://armscontrolcenter.org/wp-content/uploads/2022/11/Treaty-on-Conventional-Armed-Forces-in-Europe-Fact-Sheet.pdf
+
+de Haas, M. (2009). The Georgia conflict of August 2008: Exponent of Russia's assertive security policy. *Carré*, *1*. https://www.clingendael.org/sites/default/files/pdfs/20090101_cscp_dehaas_carre_georgia%20conflict.pdf
+
+International Republican Institute. (2015). *Ukrainian municipal survey, March 2–20, 2015* [Survey report]. https://www.iri.org/wp-content/uploads/legacy/iri.org/wysiwyg/2015-05-19_ukraine_national_municipal_survey_march_2-20_2015.pdf
+
+Kirchick, J. (2014, March 31). Putin's imaginary Nazis. *Politico Magazine*. https://www.politico.com/magazine/story/2014/03/putins-imaginary-nazis-105217/
+
+Likhachev, V. (2016). *The far right in the conflict between Russia and Ukraine* (Russie.Nei.Visions No. 95). Institut français des relations internationales. https://www.ifri.org/sites/default/files/atoms/files/rnv95_uk_likhachev_far-right_radicals_final.pdf
+
+Putin, V. (2007, February 10). *Speech and the following discussion at the Munich Conference on Security Policy* [Speech transcript]. President of Russia. http://en.kremlin.ru/events/president/transcripts/24034
+
+Steinbruner, J. D., & Lewis, J. G. (2002). The unsettled legacy of the Cold War. *Dædalus*, *131*(4). https://www.amacad.org/publication/daedalus/unsettled-legacy-cold-war
+
+The University of Chicago. (2015, September 25). *Why is Ukraine the West's fault? Featuring John Mearsheimer* [Video]. YouTube. https://www.youtube.com/watch?v=JrMiSQAGOS4
+
+U.S.-China Economic and Security Review Commission. (2026, August 31). *China's position on Russia's invasion of Ukraine*. https://www.uscc.gov/research/chinas-position-russias-invasion-ukraine
+
+```{=latex}
+\endgroup
+```
